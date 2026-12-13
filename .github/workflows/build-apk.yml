@@ -52,6 +52,7 @@ jobs:
           path: MirzzAiCode.apk
 
       - name: Publish APK to GitHub Releases
+        if: github.ref == 'refs/heads/main'
         continue-on-error: true
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
