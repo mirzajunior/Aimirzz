@@ -34,4 +34,6 @@
     <string name="sign_in_google">Masuk dengan Google</string>
     <string name="signing_in">Menghubungkan akun…</string>
     <string name="sign_out">Keluar Akun</string>
+    <string name="firebase_config_missing_title">Konfigurasi Firebase belum tersedia</string>
+    <string name="firebase_config_missing_message">APK preview ini dapat dibuka, tetapi login Google dan fitur AI belum aktif. Tambahkan app/google-services.json untuk mengaktifkan layanan.</string>
 </resources>
